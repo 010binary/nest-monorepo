@@ -10,7 +10,11 @@
   "scripts": {
     "build:all": "pnpm -r run build",
     "lint:all": "pnpm -r run lint",
-    "test:all": "pnpm -r run test"
+    "test:all": "pnpm -r run test",
+    "start:customer-panel-core": "pnpm --filter customer-panel-core start",
+    "start:mobile-core": "pnpm --filter mobile-core start",
+    "start:back-office-core": "pnpm --filter back-office-core start",
+    "start:all": "concurrently \"pnpm --filter customer-panel-core start\" \"pnpm --filter mobile-core start\" \"pnpm --filter back-office-core start\""
   },
   "keywords": [],
   "author": "Augustine",
