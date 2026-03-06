@@ -15,7 +15,7 @@
         "sourceMap": true,
         "incremental": true,
         "paths": {
-            "@my-monorepo/common": [
+            "@shared-lib/common": [
                 "./libs/common/src"
             ]
         }
