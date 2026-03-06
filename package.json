@@ -1,0 +1,19 @@
+{
+  "name": "fortpulse-backend-v2",
+  "version": "1.0.0",
+  "description": "This is the backend for fortpulse, a platform for fortpulse.",
+  "private": true,
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=8"
+  },
+  "scripts": {
+    "build:all": "pnpm -r run build",
+    "lint:all": "pnpm -r run lint",
+    "test:all": "pnpm -r run test"
+  },
+  "keywords": [],
+  "author": "Augustine",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1"
+}
