@@ -15,7 +15,7 @@
         "sourceMap": true,
         "incremental": true,
         "paths": {
-            "@shared-lib/common": [
+            "@fortpulse/common": [
                 "./libs/common/src"
             ]
         }

@@ -19,7 +19,7 @@
     "strictBindCallApply": false,
     "noFallthroughCasesInSwitch": false,
     "paths": {
-      "@shared-lib/common": [
+      "@fortpulse/common": [
         "../../libs/common/dist"
       ]
     }

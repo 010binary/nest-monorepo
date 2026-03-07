@@ -1,6 +1,6 @@
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
-import { createValidationPipe, ValidationExceptionFilter } from '@shared-lib/common';
+import { createValidationPipe, ValidationExceptionFilter } from '@fortpulse/common';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
