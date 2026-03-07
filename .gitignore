@@ -2,6 +2,14 @@ node_modules/
 
 /apps/**/node_modules/
 
-/apps/**/dist/
+/**/dist/
 
 /apps/**/build/
+
+.idea/
+
+.vscode/
+
+/**/tsconfig.build.tsbuildinfo
+
+/**/tsconfig.tsbuildinfo

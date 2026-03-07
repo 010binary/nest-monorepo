@@ -5,7 +5,9 @@ import { createValidationPipe, ValidationExceptionFilter } from '@shared-lib/com
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
+  // eslint-disable-next-line @typescript-eslint/no-unsafe-call
   app.useGlobalPipes(createValidationPipe());
+  // eslint-disable-next-line @typescript-eslint/no-unsafe-call
   app.useGlobalFilters(new ValidationExceptionFilter());
 
   await app.listen(process.env.PORT ?? 6000);

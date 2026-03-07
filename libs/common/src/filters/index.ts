@@ -1,1 +1,1 @@
-export default {};
+export * from './validation-exception.filter';
