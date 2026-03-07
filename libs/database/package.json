@@ -1,0 +1,20 @@
+{
+  "name": "@fortpulse/database",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch",
+    "typeorm": "ts-node -r tsconfig-paths/register -P tsconfig.json ../../node_modules/.bin/typeorm"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.16",
+    "@nestjs/typeorm": "^11.0.0",
+    "pg": "^8.20.0",
+    "typeorm": "^0.3.28"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.18.0"
+  }
+}

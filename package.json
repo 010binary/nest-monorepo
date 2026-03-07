@@ -14,7 +14,11 @@
     "start:customer-panel-core": "pnpm --filter customer-panel-core start",
     "start:mobile-core": "pnpm --filter mobile-core start",
     "start:back-office-core": "pnpm --filter back-office-core start",
-    "start:all": "concurrently \"pnpm --filter customer-panel-core start\" \"pnpm --filter mobile-core start\" \"pnpm --filter back-office-core start\""
+    "start:all": "concurrently \"pnpm --filter customer-panel-core start\" \"pnpm --filter mobile-core start\" \"pnpm --filter back-office-core start\"",
+    "db:migration:generate": "pnpm --filter @fortpulse/database typeorm migration:generate src/migrations/$npm_config_name -d src/data-source.ts",
+    "db:migration:run": "pnpm --filter @fortpulse/database typeorm migration:run -d src/data-source.ts",
+    "db:migration:revert": "pnpm --filter @fortpulse/database typeorm migration:revert -d src/data-source.ts",
+    "db:migration:create": "pnpm --filter @fortpulse/database typeorm migration:create src/migrations/$npm_config_name"
   },
   "keywords": [],
   "author": "Augustine",
@@ -27,6 +31,8 @@
     "eslint-plugin-prettier": "^5.2.2",
     "globals": "^16.0.0",
     "prettier": "^3.8.1",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
     "typescript-eslint": "^8.56.0"
   }
 }
