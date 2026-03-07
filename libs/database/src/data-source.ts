@@ -1,12 +1,15 @@
 import { DataSource, DataSourceOptions } from 'typeorm';
+import { validateDatabaseEnv } from './config/validate-env';
+
+validateDatabaseEnv();
 
 export const dataSourceOptions: DataSourceOptions = {
   type: 'postgres',
-  host: process.env.DB_HOST ?? 'localhost',
-  port: Number(process.env.DB_PORT) ?? 5432,
-  username: process.env.DB_USER ?? 'postgres',
-  password: process.env.DB_PASSWORD ?? 'postgres',
-  database: process.env.DB_NAME ?? 'fortpulse',
+  host: process.env.DB_HOST,
+  port: Number(process.env.DB_PORT) || 5432,
+  username: process.env.DB_USER,
+  password: process.env.DB_PASSWORD,
+  database: process.env.DB_NAME,
   entities: [__dirname + '/entities/*.entity.{js,ts}'],
   migrations: [__dirname + '/migrations/*.{ts,js}'],
   synchronize: false,
