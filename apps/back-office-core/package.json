@@ -21,6 +21,7 @@
   },
   "dependencies": {
     "@fortpulse/common": "workspace:*",
+    "@fortpulse/database": "workspace:*",
     "@nestjs/common": "^11.0.1",
     "@nestjs/config": "^4.0.3",
     "@nestjs/core": "^11.0.1",
