@@ -148,6 +148,9 @@ pnpm --filter <package-name> add <dependency>
 
 # Add a dev dependency
 pnpm --filter <package-name> add -D <dependency>
+
+# Add Package to all apps
+pnpm --filter "./apps/**" add @types/passport-jwt
 ```
 
 **Examples:**

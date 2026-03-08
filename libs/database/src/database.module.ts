@@ -3,8 +3,14 @@ import { Module, DynamicModule } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { databaseValidationSchema } from './config/validate-env';
+import { UserRepository } from './repositories/user.repo';
 
-@Module({})
+// Feature modules import DatabaseModule to access shared repositories.
+// Apps call DatabaseModule.forRoot() once in AppModule to set up the connection.
+@Module({
+  providers: [UserRepository],
+  exports: [UserRepository],
+})
 export class DatabaseModule {
   static forRoot(): DynamicModule {
     return {
@@ -36,7 +42,6 @@ export class DatabaseModule {
           }),
         }),
       ],
-      exports: [TypeOrmModule],
     };
   }
 }
