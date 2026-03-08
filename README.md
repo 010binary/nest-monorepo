@@ -27,12 +27,12 @@ fortpulse-backend-v2/
 │   ├── back-office-core        # Back-office admin API         (port 3000)
 │   ├── customer-panel-core     # Customer-facing panel API     (port 4000)
 │   └── mobile-core             # Mobile API                    (port 6000)
-└── libs/
+└── shared/
     ├── common                  # Shared DTOs, pipes, filters, interfaces
     └── database                # TypeORM + PostgreSQL module & migrations
 ```
 
-All apps are independently deployable NestJS services. Shared code lives in `libs/` and is consumed via workspace path aliases (`@fortpulse/common`, `@fortpulse/database`).
+All apps are independently deployable NestJS services. Shared code lives in `shared/` and is consumed via workspace path aliases (`@fortpulse/common`, `@fortpulse/database`).
 
 ---
 
@@ -44,7 +44,7 @@ All apps are independently deployable NestJS services. Shared code lives in `lib
 │   ├── back-office-core/
 │   ├── customer-panel-core/
 │   └── mobile-core/
-├── libs/
+├── shared/
 │   ├── common/
 │   │   └── src/
 │   │       ├── dto/            # Shared DTOs (address, pagination, phone, etc.)
@@ -320,7 +320,7 @@ Compares the current entity definitions against the database schema and generate
 pnpm db:migration:generate --name=MigrationName
 ```
 
-The file will be created at `libs/database/src/migrations/<timestamp>-MigrationName.ts`.
+The file will be created at `shared/database/src/migrations/<timestamp>-MigrationName.ts`.
 
 ### Run pending migrations
 

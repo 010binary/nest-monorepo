@@ -1,4 +1,4 @@
-// libs/database/src/database.module.ts
+// shared/database/src/database.module.ts
 import { Module, DynamicModule } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { ConfigModule, ConfigService } from '@nestjs/config';

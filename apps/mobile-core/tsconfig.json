@@ -20,10 +20,10 @@
     "noFallthroughCasesInSwitch": false,
     "paths": {
       "@fortpulse/common": [
-        "../../libs/common/dist"
+        "../../shared/common/dist"
       ],
       "@fortpulse/database": [
-        "../../libs/database/src"
+        "../../shared/database/src"
       ]
     }
   }

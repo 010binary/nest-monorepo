@@ -20,7 +20,7 @@
     "noFallthroughCasesInSwitch": false,
     "paths": {
       "@fortpulse/common": [
-        "../../libs/common/src"
+        "../../shared/common/src"
       ]
     }
   }

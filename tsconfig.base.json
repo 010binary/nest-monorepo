@@ -16,7 +16,7 @@
         "incremental": true,
         "paths": {
             "@fortpulse/common": [
-                "./libs/common/src"
+                "./shared/common/src"
             ]
         }
     }
