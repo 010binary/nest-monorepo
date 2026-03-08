@@ -1,0 +1,37 @@
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: postgres_fortpulse_v2
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: fortpulse-v2-database
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "1276:5432"
+    networks:
+      - backend_fortpulse_v2
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  redis:
+    image: redis:7
+    container_name: redis_fortpulse_v2
+    restart: unless-stopped
+    ports:
+      - "1432:6379"
+    networks:
+      - backend_fortpulse_v2
+
+volumes:
+  postgres_data:
+
+networks:
+  backend_fortpulse_v2:
+    driver: bridge
