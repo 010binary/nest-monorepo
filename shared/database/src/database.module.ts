@@ -4,6 +4,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { databaseValidationSchema } from './config/validate-env';
 import { UserRepository } from './repositories/user.repo';
+import * as path from 'path';
 
 // Feature modules import DatabaseModule to access shared repositories.
 // Apps call DatabaseModule.forRoot() once in AppModule to set up the connection.
@@ -18,6 +19,7 @@ export class DatabaseModule {
       imports: [
         ConfigModule.forRoot({
           isGlobal: true,
+          envFilePath: path.resolve(__dirname, '../../../.env'),
           validationSchema: databaseValidationSchema,
           validationOptions: {
             allowUnknown: true,

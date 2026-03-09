@@ -21,9 +21,6 @@
     "paths": {
       "@fortpulse/common": [
         "../../shared/common/dist"
-      ],
-      "@fortpulse/database": [
-        "../../shared/database/src"
       ]
     }
   }

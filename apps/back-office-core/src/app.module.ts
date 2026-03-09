@@ -5,7 +5,7 @@ import { DatabaseModule } from '@fortpulse/database';
 import { AuthModule } from './auth/auth.module';
 
 @Module({
-  imports: [DatabaseModule, AuthModule],
+  imports: [DatabaseModule.forRoot(), AuthModule],
   controllers: [AppController],
   providers: [AppService],
 })
